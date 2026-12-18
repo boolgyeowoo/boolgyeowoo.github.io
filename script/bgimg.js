@@ -1,4 +1,4 @@
-window.addEventListener("load", bgImg, true);
+window.addEventListener("DOMContentLoaded", bgImg, true);
 function bgImg() {
     if((window.innerWidth / window.innerHeight) <=0.875) {
         var background_img = "img/index/home_s_"; /*small(mobile) size window*/
