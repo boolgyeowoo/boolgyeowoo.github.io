@@ -1,8 +1,9 @@
-@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@200&family=Roboto:wght@300&family=Open+Sans:wght@300&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@200');
 
 /*font set*/
 body {
     font-family: 'Pretendard', sans-serif;
+    width: 100%;
 }
 
 /*background image design*/
@@ -11,18 +12,20 @@ body {
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
-    min-height: 100vh;
+    height: 90vh;
     background-blend-mode: multiply; /*overlay*/
+    width: 100%;
+    overflow: hidden;
+}
+
+.nav_main {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    height: 10vh;
+    background-color: #d1d1d1;
     margin: 0;
-}
-
-/*decoration clear*/
-a {
-    text-decoration: none;
-}
-
-ul {
-    list-style-type: none;
 }
 
 
@@ -60,95 +63,12 @@ div.homelogo {
     color: #fafafa;
 }
 
-/*logo transition*/
+
 img.homelogo {
-    transition: background-color 150ms, width 150ms;
     padding: 2vh;
     width: 40vw;
     min-width: 300px;
     opacity: 1.0;
-}
-
-img.homelogo:hover {
-    transition: background-color 150ms, width 150ms;
-    background-color: rgba(255, 255, 255, 0.15);
-}
-
-img.homelogo:active {
-    transition: background-color 150ms, width 150ms;
-    width: 38vw;
-}
-
-
-footer {
-    position: fixed;
-    left: 0;
-    bottom: 0;
-    width: 100%;
-}
-
-.nav_link {
-    display: inline-block;
-    transition: all 125ms;
-    color: #111111;
-    border: rgba(0,0,0,0) solid 1px;
-    box-sizing: border-box;
-    height: 4vh;
-    width: 10vw;
-    min-height: 40px;
-    max-height: 100px;
-    min-width: 120px;
-    max-width: 200px;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    font-size: 1.25rem;
-}
-
-.nav_link:hover {
-    transition: all 200ms;
-    border: #111111 solid 1px;
-}
-
-.nav_link:active {
-    transition: all 200ms;
-    color: #f0f0f0;
-    background-color: #111111;
-    border: #111111 solid 1px;
-}
-
-.nav_main {
-    background-color: rgba(255,255,255,0.9);
-    display: flex;
-    flex-direction: row;
-    justify-content: center;
-    align-items: center;
-    height: 6vh;
-    text-align: justify;
-    column-count: 4;
-    margin: 0px;
-    padding: 0px;
-    min-height: 60px;
-    max-height: 120px;
-}
-
-.sns {
-    display: inline;
-    position: fixed;
-    right: 15px;
-    top: 1vh;
-}
-
-#twitter,
-#mail,
-#twitch {
-    width: 48px;
-}
-
-#twitch {
-    position: relative;
-    top: 2px;
 }
 
 
@@ -157,18 +77,8 @@ footer {
 /*for portrait browser window*/
 @media (orientation: portrait) {
     img.homelogo {
-        transition: background-color 150ms, width 150ms;
         width: 60vw;
         min-width: 300px;
-    }
-    img.homelogo:hover {
-        transition: background-color 150ms, width 150ms;
-        width: 60vw;
-    }
-    img.homelogo:active {
-        transition: background-color 150ms, width 150ms;
-        width: 55vw;
-        min-width: 275px;
     }
 }
 /*for landscape browser window*/
@@ -200,23 +110,17 @@ footer {
         width: 60vw;
         min-width: 300px;
     }
-    img.homelogo:hover {
-        width: 60vw;
-    }
-    img.homelogo:active {
-        width: 60vw;
-        min-width: 300px;
-    }
 }
 
+
 /*layout*/
-@media (min-width: 600px) and (max-width: 799px) {
+@media (min-width: 500px) and (max-width: 799px) {
     div.homelogo {
         width: 60vw;
     }
     
     .columngap {
-        margin: 0 2.5vw;
+        margin: 0 5vw;
     }
     
     .nav_link {
@@ -227,17 +131,17 @@ footer {
 
 @media (min-width: 480px) and (max-width: 599px) {
     .columngap {
-        margin: 0 1.5vw;
+        margin: 0 3.75vw;
     }
     
     #name {
-        font-size: 1.8rem;
+        font-size: 1.7rem;
     }
 }
 
 @media (min-width: 430px) and (max-width: 479px) {
     .columngap {
-        margin: 0 0.5vw;
+        margin: 0 2.75vw;
     }
     
     .nav_link {
@@ -252,7 +156,7 @@ footer {
 
 @media (max-width: 429px) {
     .columngap {
-        margin: 0 0.25px;
+        margin: 0 2vw;
     }
     
     .nav_link {
@@ -265,14 +169,6 @@ footer {
     }
 }
 
-/*sns icon size*/
-@media (orientation: portrait) and (max-width: 799px) {
-    #twitter,
-    #mail,
-    #twitch {
-        width: 32px;
-    }
-}
 
 /*for desktop browser*/
 @media (min-width: 800px) {
@@ -283,4 +179,78 @@ footer {
     .columngap {
         margin: 0 5vw;
     }
+}
+
+
+
+
+
+
+/*------------featured images css------------*/
+
+h1.title {
+    margin: 72px 0 48px 0;
+}
+
+
+.wall-item {
+    display: block;
+    background: none;
+    margin: 0;
+    padding: 0;
+}
+
+.wall-item > img {
+    display: block;
+    width: 100%;
+    margin: 24px 0;
+}
+
+.wall {
+    display: block;
+    position: relative;
+    margin: 0 12px 0 12px;
+    max-width: 1536px;
+}
+
+.wall-column {
+    display: block;
+    position: relative;
+    width: 33.333333%;
+    float: left;
+    padding: 0 12px;
+    box-sizing: border-box;
+}
+
+.featured_main {
+    margin-bottom: 24px;
+}
+
+
+@media (max-width: 1200px) {
+    .wall-column {
+        width: 50%;
+    }
+
+    .wall {
+        max-width: 1032px;
+    }
+}
+
+@media (max-width: 800px) {
+    .wall-column {
+        width: auto;
+        float: none;
+    }
+
+    .wall {
+        max-width: 528px;
+    }
+
+    h1.title {
+        margin: 48px 0 48px 0;
+        font-size: 1.8rem;
+        font-weight: 300;
+    }
+
 }
