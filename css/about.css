@@ -1,18 +1,55 @@
 .maincontent {
-    width: 50vw;
+    width: 75vw;
     max-width: 1536px;
 }
 
+
+/*기본 프로필 2칼럼 구조*/
 .about {
     margin-bottom: 48px;
+    display: flex;
+}
+
+#pfpic {
+    width: 20vw;
+    padding: 24px;
+    min-width: 360px;
+}
+
+.about_dsc {
+    width: 35vw;
+    padding: 0 48px;
+    text-align: left;
 }
 
 #logo {
     margin-top: 24px;
 }
 
-#chiv_logo {
-    background-color: #fff;
+
+/*모바일 1칼럼*/
+@media screen and (max-width: 800px) {
+    .about {
+        display: block;
+    }
+    
+    #pfpic {
+        width: 75vw;
+    }
+    
+    .about_dsc {
+        width: 60vw;
+        text-align: center;
+    }
+}
+
+/*프덕갈*/
+.pdg>p {
+    padding-bottom: 64px;
+}
+
+#pdg_logo {
+    background-color: none;
     box-sizing: content-box;
     padding: 10px;
     height: 100px;
@@ -20,14 +57,60 @@
 }
 
 .logoimg {
-    margin: 60px 0;
+    margin: 24px 0 24px 0;
     width: 100%;
     display: flex;
     justify-content: center;
 }
 
-#description {
-    font-weight: 500;
+/*컨텍트 설명란*/
+.contact_dsc {
+    text-align: center;
+    margin: 24px;
+}
+
+
+.con_list {
+    margin: 36px 0 48px 0;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.contact {
+    display: flex;
+    align-items: center;
+/*    justify-content: center;*/
+    color: #111111;
+    font-size: 1.25rem;
+    margin: 16px auto;
+    height: 64px;
+    width: 300px;
+    transition: all 250ms;
+/*    border: 1px solid transparent;*/
+    padding-left: 12px;
+    position: relative;
+}
+
+.contact:hover {
+    transition: all 250ms;
+/*    border-bottom: 1px solid #111111;*/
+    background-color: #d1d1d1;
+}
+
+#twitter, #mail {
+    width: 64px;
+}
+
+#bsky {
+    width: 36px;
+    margin: 13px;
+}
+
+/*저작권 설명란*/
+#ccl_dsc {
+    font-weight: 400;
 }
 
 .non-comm, .comm {
@@ -41,15 +124,20 @@
 
 #copyright {
     text-align: center;
-    margin-top: 36px;
+    margin-top: 16px;
 }
 
-.ccl {
-    font-style: bold;
+#ai {
+    font-weight: 700;
+    padding: 24px 0;
+}
+
+b {
+    font-weight: 700;
 }
 
 .bold {
-    font-weight: 400;
+    font-weight: 700;
     font-size: 1.25rem;
     margin-top: 48px;
 }
@@ -70,3 +158,5 @@ a.link:hover {
 .enbold {
     font-weight: 500;
 }
+
+

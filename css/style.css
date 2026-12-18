@@ -1,8 +1,12 @@
 @import url('https://fonts.googleapis.com/css2?family=Nanum+Gothic:wght@400;700&family=Roboto:wght@300;500&display=swap');
 
+@font-face {
+    font-family: 'Pretendard';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/pretendard@1.0/Pretendard-Light.woff2') format('woff2');
+}
 
 body {
-    font-family: 'Roboto', 'Nanum Gothic', sans-serif;
+    font-family: 'Pretendard', sans-serif;
     background-color: #fafafa;
     margin: 0;
     font-weight: 300;
@@ -74,7 +78,7 @@ div.mainheader {
 
 .nav_link:hover {
     transition: all 200ms;
-    border: #111111 solid 1px;
+    border-bottom: #111111 solid 1px;
 }
 
 .nav_link:active {
@@ -154,7 +158,7 @@ p {
 
 .solid_line {
     height: 0px;
-    width: 55vw;
+    width: 75vw;
     max-width: 1600px;
     border: 1px solid #d1d1d1;
     margin: 24px 0;

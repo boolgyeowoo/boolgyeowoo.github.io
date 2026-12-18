@@ -32,6 +32,10 @@ h1.title {
     box-sizing: border-box;
 }
 
+.featured_main {
+    margin-bottom: 24px;
+}
+
 
 @media (max-width: 1200px) {
     .wall-column {
