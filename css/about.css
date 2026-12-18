@@ -12,10 +12,19 @@
 
 #pfpic {
     width: 20vw;
-    padding: 24px;
+    padding-top: 24px;
     min-width: 360px;
     position: relative;
 }
+
+/*
+#guni {
+    font-size: 0.75rem;
+    color: #7f7f7f;
+    padding: 4px 0 24px 0;
+    margin: 0;
+}
+*/
 
 .about_dsc {
     width: 35vw;
@@ -94,14 +103,6 @@
     margin-top: 24px auto;
 }
 
-/*
-div.logoimg {
-    width: 90%;
-    position: relative;
-    display: flex;
-    justify-content: center;
-}
-*/
 
 /*컨텍트 설명란*/
 .contact_dsc {
@@ -140,7 +141,7 @@ div.logoimg {
     width: 64px;
 }
 
-#bsky {
+#bsky, #furphoto {
     width: 36px;
     margin: 13px;
 }
@@ -172,6 +173,7 @@ div.logoimg {
 b {
     font-weight: 700;
 }
+
 
 .bold {
     font-weight: 700;

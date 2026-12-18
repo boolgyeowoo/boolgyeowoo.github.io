@@ -28,6 +28,10 @@ body {
     margin: 0;
 }
 
+button.nav_main {
+    color: #111;
+    font-weight: 400;
+}
 
 .container {
     display: flex;
