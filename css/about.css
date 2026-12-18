@@ -6,7 +6,7 @@
 
 /*기본 프로필 2칼럼 구조*/
 .about {
-    margin-bottom: 48px;
+    margin: 32px 0;
     display: flex;
 }
 
@@ -14,6 +14,7 @@
     width: 20vw;
     padding: 24px;
     min-width: 360px;
+    position: relative;
 }
 
 .about_dsc {
@@ -24,26 +25,62 @@
 
 #logo {
     margin-top: 24px;
+    width: 50vw;
+    min-width: 128px;
+    max-width: 270px;
+    padding: auto;
 }
 
+.logoimg {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    margin: 24px 0;
+}
 
 /*모바일 1칼럼*/
 @media screen and (max-width: 800px) {
+    .maincontent {
+        width: 90vw;
+        position: relative;
+        display: flex;
+        justify-content: center;
+    }
+    
     .about {
         display: block;
+        margin: 24 auto;
     }
     
     #pfpic {
         width: 75vw;
+        padding: 0 24px;
+        min-width: 150px;
     }
     
     .about_dsc {
-        width: 60vw;
+        width: 88vw;
         text-align: center;
+        padding: 0;
     }
+    
+    .cl_pfp {
+        position: relative;
+        display: flex;
+        justify-content: center;
+    }
+
 }
 
 /*프덕갈*/
+.pdg {
+    text-align: center;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+
 .pdg>p {
     padding-bottom: 64px;
 }
@@ -52,16 +89,19 @@
     background-color: none;
     box-sizing: content-box;
     padding: 10px;
-    height: 100px;
-    margin-top: 24px;
+    width: 70vw;
+    max-width: 422px;
+    margin-top: 24px auto;
 }
 
-.logoimg {
-    margin: 24px 0 24px 0;
-    width: 100%;
+/*
+div.logoimg {
+    width: 90%;
+    position: relative;
     display: flex;
     justify-content: center;
 }
+*/
 
 /*컨텍트 설명란*/
 .contact_dsc {
@@ -81,21 +121,18 @@
 .contact {
     display: flex;
     align-items: center;
-/*    justify-content: center;*/
     color: #111111;
     font-size: 1.25rem;
     margin: 16px auto;
     height: 64px;
-    width: 300px;
+    width: 200px;
     transition: all 250ms;
-/*    border: 1px solid transparent;*/
     padding-left: 12px;
     position: relative;
 }
 
 .contact:hover {
     transition: all 250ms;
-/*    border-bottom: 1px solid #111111;*/
     background-color: #d1d1d1;
 }
 
