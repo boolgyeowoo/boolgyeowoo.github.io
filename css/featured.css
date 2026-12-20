@@ -1,0 +1,70 @@
+h1.title {
+    margin: 24px 0;
+}
+
+.contentbox {
+    flex-direction: column;
+}
+
+.wall-item {
+    display: block;
+    background: none;
+    margin: 0;
+    padding: 0;
+}
+
+.wall-item > img {
+    display: block;
+    width: 100%;
+    margin: 24px 0;
+}
+
+.wall {
+    display: block;
+    position: relative;
+    margin: 0 12px 0 12px;
+    max-width: 1536px;
+}
+
+.wall-column {
+    display: block;
+    position: relative;
+    width: 33.333333%;
+    float: left;
+    padding: 0 12px;
+    box-sizing: border-box;
+}
+
+.featured_main {
+    margin: 24px 0;
+}
+
+/*image wall responsive css*/
+
+@media (max-width: 1200px) {
+    .wall-column {
+        width: 50%;
+    }
+
+    .wall {
+        max-width: 1032px;
+    }
+}
+
+@media (max-width: 800px) {
+    .wall-column {
+        width: auto;
+        float: none;
+    }
+
+    .wall {
+        max-width: 528px;
+    }
+
+    h1.title {
+        margin: 48px 0 48px 0;
+        font-size: 1.8rem;
+        font-weight: 300;
+    }
+
+}
