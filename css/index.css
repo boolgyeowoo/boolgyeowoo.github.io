@@ -39,6 +39,7 @@ h1.title {
     margin: 24px 0;
 }
 
+/*image wall responsive css*/
 
 @media (max-width: 1200px) {
     .wall-column {
@@ -138,48 +139,19 @@ h1.title {
 #pdg_logo {
     width: 250px;
     margin: 12px;
+    transition: all 250ms;
+    background-color: rgba(0,0,0,0);
+    
+}
+
+#pdg_logo:hover {
+    transition: all 250ms;
+    background-color: #e6e6e6;
 }
 
 #pdg_t {
     margin: 0 0 48px 0;
     font-size: 1.125rem;
-}
-
-
-/*모바일 1칼럼*/
-@media screen and (max-width: 800px) {
-    .maincontent {
-        width: 90vw;
-        position: relative;
-        display: flex;
-        justify-content: center;
-    }
-    
-    .about {
-        display: block;
-        margin: 24 auto;
-    }
-    
-    #pfpic {
-        width: 75vw;
-        padding: 0 24px;
-        min-width: 150px;
-        justify-content: center;
-        float: center;
-    }
-    
-    .about_dsc {
-        width: 88vw;
-        text-align: center;
-        padding: 0;
-    }
-    
-    .cl_pfp, .about_dsc {
-        position: relative;
-        display: flex;
-        justify-content: center;
-    }
-
 }
 
 #moreimg {
@@ -203,21 +175,14 @@ h1.title {
     transition: all 200ms;
     background-color: #e6e6e6;
     border-bottom: rgba(0, 0, 0, 0) solid 1px;
-/*    background-color: #d1d1d1;*/
 }
 
 #moreimg:active {
     transition: all 200ms;
-/*    color: #fafafa;*/
     border-bottom: rgba(0, 0, 0, 0) solid 1px;
-/*    border-bottom: #111111 solid 1px;*/
 }
 
 /*컨텍트*/
-.contact_dsc {
-    text-align: center;
-    margin: 24px;
-}
 
 .con_list {
     margin: 0;
@@ -229,10 +194,12 @@ h1.title {
 
 .contact {
     display: flex;
+    justify-content: center;
     align-items: center;
     color: #111111;
     font-size: 1.25rem;
     margin: 16px;
+    width: 48px;
     height: 48px;
     transition: all 250ms;
     padding-left: 0px;
@@ -250,7 +217,6 @@ h1.title {
 
 #bsky, #furphoto {
     width: 28px;
-    margin: 12px;
 }
 
 footer {
@@ -258,3 +224,82 @@ footer {
     flex-direction: column;
     margin: 48px 0 0 0;
 }
+
+
+
+
+
+/*모바일 레이아웃 1칼럼*/
+@media (orientation: portrait) and (max-width: 800px) {
+    .maincontent {
+        width: 90vw;
+        position: relative;
+        display: flex;
+        justify-content: center;
+    }
+    
+    .solid_line {
+        margin: 36px 0;
+    }
+    
+    .about {
+        display: block;
+        margin: 24 auto;
+    }
+    
+    #pfpic {
+        width: 75vw;
+        padding: 0 24px;
+        min-width: 150px;
+    }
+    
+    .about_dsc {
+        width: 88vw;
+        text-align: center;
+        padding: 0;
+        font-size: 0.875rem;
+    }
+    
+    .cl_dsc, .cl_pfp {
+        position: relative;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+    }
+    
+    #guni {
+        font-size: 0.6rem;
+    }
+    
+    #equip {
+        font-size: 0.75rem;
+    }
+    
+    #pdg_logo {
+        width: 200px;
+    }
+    
+    #pdg_t {
+        font-size: 0.875rem;
+    }
+    
+    #moreimg {
+        font-size: 1rem;
+        margin: 24px;
+    }
+    
+    .contact {
+        margin: 6px;
+    }
+    
+    #twitter, #mail {
+        width: 32px;
+    }
+    
+    #bsky, #furphoto {
+        width: 20px;
+    }
+
+}
+
