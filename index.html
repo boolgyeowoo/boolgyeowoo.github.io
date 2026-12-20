@@ -5,39 +5,40 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="user-scalable=yes, initial-scale=1.0, maximum-scale=1.0,
 minimum-scale=1.0, width=device-width">
-    <title>Home &#45; boolgyeowoo photo</title>
     <link rel="stylesheet" type="text/css" href="css/style.css">
     <link rel="stylesheet" type="text/css" href="css/index.css">
+<!--    <link rel="stylesheet" type="text/css" href="css/about.css">-->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+    <script type="text/javascript" src="script/mobl_nav.js"></script>
+    <script type="text/javascript" src="script/jaliswall.js"></script>
+    <title>featured &#45; boolgyeowoo photo</title>
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
     <link rel="icon" href="favicon.png" type="image/png">
-    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
-    <script type="text/javascript" src="script/bgimg.js"></script>
-    <script type="text/javascript" src="script/jaliswall.js"></script>
-    <meta content="fursuit photos by boolgyeowoo" name="description">
 </head>
 
 <body onload="$('.wall').jaliswall({item:'.wall-item'});">
-    <div id="bgImage">  
-        <div class="container">
-            <div class="homelogo">
-                <img class="homelogo" src="img/BYW_logo_WH_c.svg" alt="sites main logo white">
+    <header>
+        <div class="mainheader">
+            <div class="headercontent">
+                <div class="sitelogo"><a href="index.html"><img class="sitelogo" src="img/BYW_logo_BK_c.svg"></a></div>
+<!--
+                <span id="menu_icon" onclick="$('#nav_main').slideToggle(300);">
+                    <span class="icon_bar" id="iconbar_top"></span><span class="icon_bar" id="iconbar_mid"></span><span class="icon_bar" id="iconbar_btm"></span>
+                </span>
+-->
             </div>
-            <p id="name">boolgyeowoo</p>
-        </div>
-    </div>
-    <div class="nav_main">
-                <nav>
-            <ul class="nav_main">
-                <li class="columngap"><a class="nav_link" href="about.html">about</a></li>
-                <li class="columngap"><button class="nav_link" id="featured">featured<br>∨</button></li>
-                <li class="columngap"><a class="nav_link" href="session.html">sessions</a></li>
+<!--
+            <ul id="nav_main">
+                <li><a class="nav_link" href="about.html">about</a></li>
+                <li><a class="nav_link" href="session.html">sessions</a></li>
             </ul>
-        </nav>
-    </div>
-    <div class="contentbox" >
+-->
+        </div>
+    </header>
+    <div class="contentbox">
         <!--       main contents will be placed in here     -->
         <div class="featured_main">
-            <h1 class="title">Featured Images</h1>
+<!--            <h1 class="title">Featured Images</h1>-->
             <div class="wall">
                 <div class="wall-item"><img src="img/featured/featured_1.jpg"></div>
                 <div class="wall-item"><img src="img/featured/featured_2.jpg"></div>
@@ -71,22 +72,38 @@ minimum-scale=1.0, width=device-width">
                 <div class="wall-item"><img src="img/featured/featured_30.jpg"></div>
             </div>
         </div>
+        <div class="solid_line"></div>
+        <h1 class="title">About</h1>
+            <div class="about">
+                <div class="cl_pfp">
+                    <img id="pfpic" src="img/about/pfpic.jpg" title="Photographer Walter by @guni1636">
+                    <p id="guni">by @guni1636</p>
+                </div>
+                <div class="cl_dsc">
+                    <div class="logoimg"><img id="logo" src="img/BYW_logo_BK_c.svg" title="안녕하새오 여우애오 사진찌거오 털조아오 🐾"></div>
+                    <p class="about_dsc">안녕하세요 붉여우입니다.</p>
+                    <p class="about_dsc">2020년 1월부터 퍼슈트 촬영회와 행사에서 사진사로 활동하고 있습니다.</p>
+                    <p class="about_dsc">퍼슈트 캐릭터의 개성과 본연의 색채를 살리는 사진을 지향합니다.</p>
+                    <p class="about_dsc">최고의 퀄리티를 위해 작업물 하나하나에 심혈을 기울입니다.</p>
+                    <p class="about_dsc"><br><br></p>
+                    <p class="about_dsc" id="equip">사용장비 &#58; Panasonic DC&#45;G9 &#43; Olympus M.ZD 12&#45;100mm f4 PRO</p>
+                    <p class="about_dsc"><br><br></p>
+                    <div class="pdg">
+                        <a href="https://x.com/productiongal_" title="Production GAL" target="_blank"><img id="pdg_logo" src="img/about/pdgal_logo_horizontal_blue.png"></a>
+                    </div>
+                    <div class="pdg" id="pdg_t">Crew of PDG</div>
+                </div>
+            </div>
+            <a id="moreimg" href="session.html">more images &gt;</a>
     </div>
-    <button id="bttop" aria-label="맨 위로">&uarr; top</button>
-    <script>
-        const btn = document.getElementById('bttop');
-        window.addEventListener('scroll', () => {
-            btn.classList.toggle('show', window.scrollY > 200);
-        });
-        btn.addEventListener('click', () => {
-            window.scrollTo({ top: 0, behavior: 'smooth' });
-        });
-        
-        document.getElementById('featured').addEventListener('click', () => {
-            window.scrollTo({ top: window.innerHeight, behavior: 'smooth' });
-        });
-    </script>
+    <a href="#" class="bttop">&uarr; top</a>
     <footer class="footer">
+        <div class="con_list">
+            <a class="contact" href="https://x.com/boolgyeowoo" title="&#64;boolgyeowoo" target="_blank"><img id="twitter" src="img/icon/Twitter_Logo_blue.svg"></a>
+            <a class="contact" href="https://byw.bsky.social" title="&#64;byw.bsky.social" target="_blank"><img id="bsky" src="https://web-cdn.bsky.app/static/favicon.png"></a>
+            <a class="contact" href="https://fur.photos/boolgyeowoo" title="FurPhotos" target="_blank"><img id="furphoto" src="https://fur.photos/fp-dark.png"></a>
+            <a class="contact" href="mailto:boolgyeowoo@gmail.com"><img id="mail" src="img/icon/mail_black.svg"></a>
+        </div>
         <p>Copyright 2020&ndash;2026. boolgyeowoo All rights reserved.</p>
     </footer>
 </body>

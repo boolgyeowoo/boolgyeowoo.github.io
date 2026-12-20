@@ -1,201 +1,10 @@
-@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@200');
-
-/*font set*/
-body {
-    font-family: 'Pretendard', sans-serif;
-    width: 100%;
-}
-
-/*background image design*/
-#bgImage {
-    background-color: rgba(0, 0, 0, 0.15); /*overlay color*/
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-    height: 90vh;
-    background-blend-mode: multiply; /*overlay*/
-    width: 100%;
-    overflow: hidden;
-}
-
-.nav_main {
-    display: flex;
-    flex-direction: row;
-    justify-content: center;
-    align-items: center;
-    height: 10vh;
-    background-color: #d1d1d1;
-    margin: 0;
-}
-
-button.nav_main {
-    color: #111;
-    font-weight: 400;
-}
-
-.container {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    margin-top: auto;
-    margin-bottom: auto;
-    position: relative;
-    top: 25vh;
-}
-
-div.homelogo {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    height: 27vh;
-}
-
-#name {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    padding: 10px;
-    position: relative;
-    margin: 5vh 0 0 0;
-    font-family: 'Montserrat';
-    font-style: sans-serif;
-    font-weight: 200;
-    font-size: 2rem;
-    color: #fafafa;
-}
-
-
-img.homelogo {
-    padding: 2vh;
-    width: 40vw;
-    min-width: 300px;
-    opacity: 1.0;
-}
-
-
-
-/*code for responsive web*/
-/*for portrait browser window*/
-@media (orientation: portrait) {
-    img.homelogo {
-        width: 60vw;
-        min-width: 300px;
-    }
-}
-/*for landscape browser window*/
-@media (orientation: landscape) and (max-height: 600px) {
-    img.homelogo {
-        max-height: 200px;
-        min-width: 300px;
-        height: 30vh;
-    }
-    
-    #name {
-        font-size: 1.6rem;
-    }
-    
-    .nav_main {
-        min-height: 50px;
-    }
-    
-    .nav_link {
-        font-size: 1.1rem;
-        min-height: 36px;
-    }
-}
-
-/*for mobile display*/
-/*logo transition*/
-@media (orientation: portrait) and (max-width: 500px) {
-    img.homelogo {
-        width: 60vw;
-        min-width: 300px;
-    }
-}
-
-
-/*layout*/
-@media (min-width: 500px) and (max-width: 799px) {
-    div.homelogo {
-        width: 60vw;
-    }
-    
-    .columngap {
-        margin: 0 5vw;
-    }
-    
-    .nav_link {
-        font-size: 1.2rem;
-        min-width: 110px;
-    }
-}
-
-@media (min-width: 480px) and (max-width: 599px) {
-    .columngap {
-        margin: 0 3.75vw;
-    }
-    
-    #name {
-        font-size: 1.7rem;
-    }
-}
-
-@media (min-width: 430px) and (max-width: 479px) {
-    .columngap {
-        margin: 0 2.75vw;
-    }
-    
-    .nav_link {
-        font-size: 1.1rem;
-        min-width: 104px;
-    }
-    
-    #name {
-        font-size: 1.6rem;
-    }
-}
-
-@media (max-width: 429px) {
-    .columngap {
-        margin: 0 2vw;
-    }
-    
-    .nav_link {
-        font-size: 0.9rem;
-        min-width: 82px;
-    }
-    
-    #name {
-        font-size: 1.4rem;
-    }
-}
-
-
-/*for desktop browser*/
-@media (min-width: 800px) {
-    div.homelogo {
-        height: 20vh;
-    }
-    
-    .columngap {
-        margin: 0 5vw;
-    }
-}
-
-
-
-
-
-
-/*------------featured images css------------*/
-
 h1.title {
-    margin: 72px 0 48px 0;
+    margin: 24px 0;
 }
 
+.contentbox {
+    flex-direction: column;
+}
 
 .wall-item {
     display: block;
@@ -227,7 +36,7 @@ h1.title {
 }
 
 .featured_main {
-    margin-bottom: 24px;
+    margin: 24px 0;
 }
 
 
@@ -257,4 +66,195 @@ h1.title {
         font-weight: 300;
     }
 
+}
+
+
+/*about*/
+
+/*기본 프로필 2칼럼 구조*/
+.about {
+    margin: 0 0 24px 0;
+    display: flex;
+}
+
+#pfpic {
+    width: 384px;
+    padding-top: 24px;
+}
+
+.cl_pfp {
+    flex-direction: column;
+    padding: 0 12px;
+/*
+    display: flex;
+    position: relative;
+    justify-content: center;
+*/
+}
+
+#guni {
+    font-size: 0.75rem;
+    color: #7f7f7f;
+    padding: 4px 0 24px 0;
+    margin: 0;
+}
+
+.about_dsc {
+    width: 35vw;
+    padding-left: 48px;
+    text-align: left;
+    max-width: 670px;
+    margin: 7px 0;
+}
+
+#logo {
+    margin-top: 24px;
+    width: 50vw;
+    min-width: 128px;
+    max-width: 270px;
+    padding: auto;
+}
+
+.logoimg {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    margin: 24px 0;
+}
+
+#equip {
+    color: #7f7f7f;
+    font-size: 0.875rem;
+}
+
+.pdg {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    margin: 32px 0 0 0;
+    padding: 0 48px;
+}
+
+#pdg_logo {
+    width: 250px;
+    margin: 12px;
+}
+
+#pdg_t {
+    margin: 0 0 48px 0;
+    font-size: 1.125rem;
+}
+
+
+/*모바일 1칼럼*/
+@media screen and (max-width: 800px) {
+    .maincontent {
+        width: 90vw;
+        position: relative;
+        display: flex;
+        justify-content: center;
+    }
+    
+    .about {
+        display: block;
+        margin: 24 auto;
+    }
+    
+    #pfpic {
+        width: 75vw;
+        padding: 0 24px;
+        min-width: 150px;
+        justify-content: center;
+        float: center;
+    }
+    
+    .about_dsc {
+        width: 88vw;
+        text-align: center;
+        padding: 0;
+    }
+    
+    .cl_pfp, .about_dsc {
+        position: relative;
+        display: flex;
+        justify-content: center;
+    }
+
+}
+
+#moreimg {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: all 125ms;
+    color: #111111;
+    box-sizing: border-box;
+    height: 60px;
+    width: 200px;
+    font-size: 1.25rem;
+    padding: 0;
+    margin: 60px;
+    background-color: #fafafa;
+    border-bottom: #111111 solid 1px;
+}
+
+
+#moreimg:hover {
+    transition: all 200ms;
+    background-color: #e6e6e6;
+    border-bottom: rgba(0, 0, 0, 0) solid 1px;
+/*    background-color: #d1d1d1;*/
+}
+
+#moreimg:active {
+    transition: all 200ms;
+/*    color: #fafafa;*/
+    border-bottom: rgba(0, 0, 0, 0) solid 1px;
+/*    border-bottom: #111111 solid 1px;*/
+}
+
+/*컨텍트*/
+.contact_dsc {
+    text-align: center;
+    margin: 24px;
+}
+
+.con_list {
+    margin: 0;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    flex-direction:row;
+}
+
+.contact {
+    display: flex;
+    align-items: center;
+    color: #111111;
+    font-size: 1.25rem;
+    margin: 16px;
+    height: 48px;
+    transition: all 250ms;
+    padding-left: 0px;
+    position: relative;
+}
+
+.contact:hover {
+    transition: all 250ms;
+    background-color: #e6e6e6;
+}
+
+#twitter, #mail {
+    width: 48px;
+}
+
+#bsky, #furphoto {
+    width: 28px;
+    margin: 12px;
+}
+
+footer {
+    display: flex;
+    flex-direction: column;
+    margin: 48px 0 0 0;
 }
