@@ -1,4 +1,84 @@
 {
+  "crs": {
+    "image": "crs.jpg",
+    "grad_start": "#888",
+    "grad_end": "#FFF",
+    "full_name": "Cirrus Debut",
+    "date": "2026&ndash;09",
+    "href": "session/crs.html"
+  },
+  "yml2nd": {
+    "image": "yml2nd.jpg",
+    "grad_start": "#888",
+    "grad_end": "#FFF",
+    "full_name": "Yongma Land 2",
+    "date": "2024&ndash;03",
+    "href": "session/yml2nd.html"
+  },
+  "deru": {
+    "image": "deru.jpg",
+    "grad_start": "#888",
+    "grad_end": "#FFF",
+    "full_name": "Deru &amp; AseolFur",
+    "date": "2023&ndash;12",
+    "href": "session/deru.html"
+  },
+  "syd": {
+    "image": "syd.jpg",
+    "grad_start": "#888",
+    "grad_end": "#FFF",
+    "full_name": "Seonyudo Park",
+    "date": "2020&ndash;11",
+    "href": "session/syd.html"
+  },
+  "hfps10": {
+    "image": "hfps10.jpg",
+    "grad_start": "#888",
+    "grad_end": "#FFF",
+    "full_name": "Hells Furry Photo Session",
+    "date": "2023&ndash;04",
+    "href": "session/hfps10.html"
+  },
+  "msc": {
+    "image": "MSC.jpg",
+    "grad_start": "#888",
+    "grad_end": "#FFF",
+    "full_name": "Korean Folk",
+    "date": "2022&ndash;06",
+    "href": "session/msc.html"
+  },
+  "ymland": {
+    "image": "ymland.jpg",
+    "grad_start": "#888",
+    "grad_end": "#FFF",
+    "full_name": "Yongma Land",
+    "date": "2022&ndash;04",
+    "href": "session/ymland.html"
+  },
+  "njmr": {
+    "image": "NJMR.jpg",
+    "grad_start": "#888",
+    "grad_end": "#FFF",
+    "full_name": "Nijimori",
+    "date": "2022&ndash;04",
+    "href": "session/njmr.html"
+  },
+  "O515": {
+    "image": "O515.jpg",
+    "grad_start": "#888",
+    "grad_end": "#FFF",
+    "full_name": "O515",
+    "date": "2021&ndash;05",
+    "href": "session/O515.html"
+  },
+  "nmk": {
+    "image": "NMK.jpg",
+    "grad_start": "#888",
+    "grad_end": "#FFF",
+    "full_name": "new MIKO",
+    "date": "2021&ndash;05",
+    "href": "session/nmk.html"
+  },
   "snmk": {
     "image": "SNMK.jpg",
     "grad_start": "#707070",
@@ -40,14 +120,5 @@
     "date": "2020&ndash;03",
     "href": "session/sf1.html",
     "href2": "session/sf2.html"
-  },
-  "lfff": {
-    "image": "LFFF.jpg",
-    "grad_start": "#505050",
-    "grad_end": "#D1D1D1",
-    "full_name": "LastFur &amp; FirstFur",
-    "date": "2020&ndash;01",
-    "href": "session/lfff1.html",
-    "href2": "session/lfff2.html"
   }
 }

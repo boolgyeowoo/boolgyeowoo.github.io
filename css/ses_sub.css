@@ -29,8 +29,9 @@
     flex-direction: row;
     justify-content: center;
     align-items: center;
-    column-count: 7;
+    column-count: 15;
     margin: 0;
+    width: 150vw;
     height: 75px;
     padding: 0;
 }
